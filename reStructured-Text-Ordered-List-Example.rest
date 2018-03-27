@@ -1,0 +1,46 @@
+#. do this first
+    * consider this
+      ::
+
+          some multi-line code to consider
+          this code is multi-line
+
+    * also consider this bullet point
+
+#. do this second
+    * note about the second step
+    * note the blank line confusingly required here
+
+    #. first part of second step
+        #. do a user thing
+           ::
+
+               [user@host:pwd] do_user_thing.sh
+
+
+        #. look at this code stuff
+           ::
+
+               some code stuff
+
+        #. a step that doesn't require code
+    #. second part of step two - do a root thing
+       ::
+
+           [root@host:pwd] do_root_thing.sh
+
+       * you just did a root thing
+       * another note about doing the root thing
+
+#. third thing
+    * note about the third thing that does not indent the third thing's code block
+   ::
+
+       [user@host:pwd] third_thing.sh
+
+#. last thing
+    * you have done all the things
+
+--
+
+#. start another ordered list
